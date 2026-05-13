@@ -1,11 +1,13 @@
 bootstrap_abilities:
 - 43b3754c-def4-4699-a673-1d85648fda6a
+deployments:
+- 47abe1f5-55a5-46cc-8cad-506dac8ea6d9
+- 5a39d7ed-45c9-4a79-b581-e5fb99e24f65
+- 0093c0e0-68b6-4cab-b0d4-2b40b3c78f71
+- 1837b43e-4fff-46b2-a604-a602f7540469
+- 0360ede1-3c28-48d3-a6ef-6e98f562c5af
 implant_name: splunkd
 sleep_max: 60
 sleep_min: 30
 untrusted_timer: 90
 watchdog: 0
-deployments:
-  - 2f34977d-9558-4c12-abad-349716777c6b #54ndc47
-  - 356d1722-7784-40c4-822b-0cf864b0b36d #Manx
-  - 0ab383be-b819-41bf-91b9-1bd4404d83bf #Ragdoll

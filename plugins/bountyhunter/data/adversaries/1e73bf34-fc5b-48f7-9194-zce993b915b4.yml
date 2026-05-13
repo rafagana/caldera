@@ -1,0 +1,9 @@
+---
+
+id: 1e73bf34-fc5b-48f7-9194-zce993b915b4
+name: Bounty Hunter - DoS Attack hping3
+description: |
+  Adversary Profile for Bounty Hunter DoS attack against Linux Targets.
+atomic_ordering:
+  - 9c109820-6c4d-4378-9a82-00a75323bfda        # Nmap host scan
+  - 6g109820-6c4d-4378-9a82-17a75323bfda        # Performs hping3 flood attack on network targets

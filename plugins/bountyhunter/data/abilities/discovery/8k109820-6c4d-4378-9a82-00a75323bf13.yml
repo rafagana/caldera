@@ -1,0 +1,39 @@
+- tactic: discovery
+  technique_name: System Network Configuration Discovery
+  technique_id: T1016
+  name: Get Gateway IP
+  description: Find the GatewayIP address
+  executors:
+  - name: sh
+    platform: linux
+    command: ip route | grep default | awk '{print $3}'
+    code: null
+    language: null
+    build_target: null
+    payloads:
+    - sandcat.go-linux
+    uploads: []
+    timeout: 60
+    parsers:
+    - module: plugins.stockpile.app.parsers.basic
+      parserconfigs:
+      - source: network.gateway.ip
+        edge: is_gateway
+        target: network.gateway.ip
+        custom_parser_vals: {}
+    cleanup: []
+    variations: []
+    additional_info: {}
+  requirements: []
+  privilege: ''
+  repeatable: false
+  buckets:
+  - discovery
+  additional_info:
+    success_rate: '1'
+    stealthiness: '1'
+  access: {}
+  singleton: false
+  plugin: bountyhunter
+  delete_payload: true
+  id: 8k109820-6c4d-4378-9a82-00a75323bf13

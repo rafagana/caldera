@@ -1,0 +1,11 @@
+---
+
+id: 5t73bf34-fc5b-48f7-9194-zce993b915v8
+name: Bounty Hunter - MiTM Attack with arpspoof
+description: |
+  Adversary Profile for Bounty Hunter MiTM attack against Linux Targets.
+atomic_ordering:
+  - 8k109820-6c4d-4378-9a82-00a75323bf13        # Find gateway IP address
+  - 9c109820-6c4d-4378-9a82-00a75323bfda        # Run Nmap host scan to detect other machines in given IP range
+  - 7h109820-6c4d-4378-9a82-17a75323bfih        # Man in the Middle with arpspoof
+  
